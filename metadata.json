@@ -1,0 +1,12 @@
+{
+  "name": "EMF Hunter Hidden Camera Detector Pro",
+  "description": "Advanced EMF, Hidden Camera, Microphone, and Suspicious Device Detector for Samsung Galaxy S25 Ultra with full sensor suite, room sweep checklist, and APK build workflow.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
